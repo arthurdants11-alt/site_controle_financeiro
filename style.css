@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+body {
+    background-color: #0e0e0e;
+    color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 420px;
+    background-color: #181818;
+    border-radius: 20px;
+    padding: 2rem 1.75rem 1.75rem;
+    border: 1px solid #2a2a2a;
+}
+
+h1 {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    color: #FFD700;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+
+h1::after {
+    content: 'Controle Financeiro';
+    display: block;
+    font-size: 11px;
+    color: #555;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 400;
+    margin-top: 4px;
+}
+
+h2 {
+    background: linear-gradient(135deg, #1e1a00, #2a2200);
+    border: 1px solid #3a3000;
+    border-radius: 14px;
+    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0;
+    font-size: 22px;
+    font-weight: 600;
+    color: #FFD700;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+h2::before {
+    content: 'Saldo Atual';
+    display: block;
+    font-size: 11px;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 400;
+}
+
+label {
+    display: block;
+    font-size: 11px;
+    font-weight: 500;
+    color: #777;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 6px;
+    margin-top: 1rem;
+}
+
+input {
+    width: 100%;
+    padding: 11px 14px;
+    background: #111;
+    border: 1px solid #2c2c2c;
+    border-radius: 10px;
+    color: #f0f0f0;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: #FFD700;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 1rem;
+    background: #FFD700;
+    border: none;
+    border-radius: 12px;
+    color: #111;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    letter-spacing: 0.3px;
+    transition: background 0.2s, transform 0.1s;
+}
+
+button:hover { background: #f0c800; }
+button:active { transform: scale(0.98); }
+
+ul {
+    list-style: none;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+ul::before {
+    content: 'Histórico';
+    display: block;
+    font-size: 11px;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+}
+
+li {
+    background: #111;
+    border: 1px solid #242424;
+    border-radius: 10px;
+    padding: 11px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: #ddd;
+}
